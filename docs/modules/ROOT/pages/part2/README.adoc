@@ -316,6 +316,14 @@ ifeval::[{is_ctf} == 1]
 | Let us redirect you to one of our crypto currency addresses which are not promoted any longer.
 | xref:part2/unvalidated-redirects.adoc#_let_us_redirect_you_to_one_of_our_crypto_currency_addresses[💡]
 
+| Passkey Bypass
+| Log in as _passkey-user_ with their passkey, but without ever having access to it.
+| xref:part2/broken-authentication.adoc#_log_in_as_passkey_user_with_their_passkey_but_without_ever_having_access_to_it[💡]
+
+| Passkey Hijack
+| Take over the existing passkey of _passkey-user_ and use it to properly log in to their account.
+| xref:part2/broken-access-control.adoc#_take_over_the_existing_passkey_of_passkey_user_and_use_it_to_properly_log_in_to_their_account[💡]
+
 | Password Hash Leak
 | Obtain the password (hash) of the currently logged-in user directly from a REST API endpoint.
 | xref:part2/sensitive-data-exposure.adoc#_obtain_the_password_hash_of_the_currently_logged_in_user_directly_from_a_rest_api_endpoint[💡]
@@ -858,6 +866,16 @@ ifeval::[{is_ctf} == 0]
 | Let us redirect you to one of our crypto currency addresses which are not promoted any longer.
 | xref:part2/unvalidated-redirects.adoc#_let_us_redirect_you_to_one_of_our_crypto_currency_addresses[💡]
 | xref:appendix/solutions.adoc#_let_us_redirect_you_to_one_of_our_crypto_currency_addresses[📕]
+
+| Passkey Bypass
+| Log in as _passkey-user_ with their passkey, but without ever having access to it.
+| xref:part2/broken-authentication.adoc#_log_in_as_passkey_user_with_their_passkey_but_without_ever_having_access_to_it[💡]
+| xref:appendix/solutions.adoc#_log_in_as_passkey_user_with_their_passkey_but_without_ever_having_access_to_it[📕]
+
+| Passkey Hijack
+| Take over the existing passkey of _passkey-user_ and use it to properly log in to their account.
+| xref:part2/broken-access-control.adoc#_take_over_the_existing_passkey_of_passkey_user_and_use_it_to_properly_log_in_to_their_account[💡]
+| xref:appendix/solutions.adoc#_take_over_the_existing_passkey_of_passkey_user_and_use_it_to_properly_log_in_to_their_account[📕]
 
 | Password Hash Leak
 | Obtain the password (hash) of the currently logged-in user directly from a REST API endpoint.

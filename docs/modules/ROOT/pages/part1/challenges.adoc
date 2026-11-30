@@ -79,6 +79,7 @@ or awareness trainings
 vulnerabilities but promoting good (security) practices
 * *OSINT* marks challenges which require some Internet research or
 _social stalking_ activity outside the application
+* *Passkey / WebAuthn* marks challenges which target passkey-based authentication using the WebAuthn standard
 * *Prerequisite* marks challenges which need to be solved before one
 or more other challenges can be (realistically) solved
 * *Requires {{dependency}}* marks challenges strictly depending on an external service, local endpoint, or API key in order to be solvable

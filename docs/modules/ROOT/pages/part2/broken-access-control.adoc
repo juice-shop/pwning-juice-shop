@@ -62,6 +62,10 @@ ____
 | Put an additional product into another user's shopping basket.
 | ⭐⭐⭐
 
+| Passkey Hijack
+| Take over the existing passkey of _passkey-user_ and use it to properly log in to their account.
+| ⭐⭐⭐⭐⭐
+
 | Product Tampering
 | Change the `href` of the link within the OWASP SSL Advanced Forensic Tool (O-Saft) product description into _https://owasp.slack.com_.
 | ⭐⭐⭐
@@ -185,6 +189,18 @@ to get your hands dirty by putting a product into someone else's basket
 that cannot be already in there!
 
 include::../../partials/hints/basketManipulateChallenge.adoc[]
+
+== Take over the existing passkey of passkey-user and use it to properly log in to their account
+
+Passkeys tie a user account to a credential which is identified by a
+credential ID and backed by a private key on the user's device. A
+secure implementation must make sure that nobody but the legitimate
+owner is able to add, replace or otherwise modify the passkeys that are
+associated with an account. In this challenge you are supposed to take
+over a passkey that belongs to another user, instead of merely getting
+logged in.
+
+include::../../partials/hints/passkeyCredentialOverwriteChallenge.adoc[]
 
 == Change the href of the link within the O-Saft product description
 

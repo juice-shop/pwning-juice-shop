@@ -24,6 +24,10 @@ include::../attributes.adoc[]
 | Log in with Bjoern's Gmail account without previously changing his password, applying SQL Injection, or hacking his Google account.
 | ⭐⭐⭐⭐
 
+| Passkey Bypass
+| Log in as _passkey-user_ with their passkey, but without ever having access to it.
+| ⭐⭐⭐⭐⭐
+
 | Password Strength
 | Log in with the administrator's user credentials without previously changing them or applying SQL Injection.
 | ⭐⭐
@@ -153,6 +157,17 @@ The unremarkable side note _*without* hacking his Google account_ in
 the challenge description is _not a joke_. Please do not try to break
 into Bjoern's (or anyone else's) Google account. This would be a
 criminal act.
+
+== Log in as passkey-user with their passkey, but without ever having access to it
+
+Passkeys are a passwordless login mechanism based on the WebAuthn
+standard. Instead of a shared secret, the user's device holds a private
+key and proves possession of it by signing a challenge from the server.
+The server only has to verify that signature to know who is logging in.
+This challenge is about a user account that is protected by a passkey
+which you do not possess.
+
+include::../../partials/hints/passkeySignatureChallenge.adoc[]
 
 == Log in with the administrator's user credentials without previously changing them or applying SQL Injection
 

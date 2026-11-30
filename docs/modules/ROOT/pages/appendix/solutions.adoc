@@ -2163,6 +2163,10 @@ challenge.
             }(13, 144, 87, 152, 139, 144, 83, 138) + 10..toString(36).toLowerCase()
 ----
 
+=== Log in as passkey-user with their passkey, but without ever having access to it
+
+// TODO Add solution for passkeySignatureChallenge
+
 === Log in with the (non-existing) accountant without ever registering that user
 
 . Go to http://localhost:3000/#/login and try logging in with _Email_
@@ -2503,6 +2507,10 @@ to bypass the redirect allowlist and still get the intended image
 returned cross-domain.
 +
 image::appendix/delivery-boxes_placeKitten.png[Placekitten images put on the delivery boxes]
+
+=== Take over the existing passkey of passkey-user and use it to properly log in to their account
+
+// TODO Add solution for passkeyCredentialOverwriteChallenge
 
 == ⭐⭐⭐⭐⭐⭐ Challenges
 
