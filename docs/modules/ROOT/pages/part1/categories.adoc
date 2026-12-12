@@ -8,9 +8,9 @@ vulnerability types from well-known lists or documents, such as
 https://owasp.org/www-project-top-ten/[OWASP Top 10],
 https://owasp.org/www-project-application-security-verification-standard/[OWASP ASVS],
 https://owasp.org/www-project-automated-threats-to-web-applications/[OWASP Automated Threat Handbook],
-https://owasp.org/www-project-api-security/[OWASP API Security Top 10]
-and
-https://owasp.org/www-project-top-10-privacy-risks[OWASP Top 10 Privacy Risks]
+https://owasp.org/www-project-api-security/[OWASP API Security Top 10],
+https://owasp.org/www-project-top-10-privacy-risks[OWASP Top 10 Privacy Risks],
+https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/[OWASP Top 10 for Agentic Applications 2026]
 or MITRE's https://cwe.mitre.org/[Common Weakness Enumeration]. The
 following table presents a mapping of the Juice Shop's categories to
 OWASP, CWE and WASC threats, risks and attacks (without claiming to be
@@ -23,6 +23,11 @@ image::part1/categories.png[Category breakdown]
 
 |===
 | Category | OWASP | CWE | WASC
+
+| AI/LLM
+| https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/[ASI01:2026], https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/[ASI02:2026], https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/[ASI03:2026], https://genai.owasp.org/llm-top-10/[LLM01:2025], https://genai.owasp.org/llm-top-10/[LLM06:2025]
+| -
+| -
 
 | Broken Access Control
 | https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/[A1:2025], https://owasp.org/Top10/2025/A06_2025-Insecure_Design/[A6:2025], https://owasp.org/Top10/A01_2021-Broken_Access_Control/[A1:2021], https://owasp.org/www-project-api-security[API1:2019], https://owasp.org/www-project-api-security[API5:2019]
@@ -104,3 +109,42 @@ image::part1/categories.png[Category breakdown]
 | https://cwe.mitre.org/data/definitions/532.html[CWE-532], https://cwe.mitre.org/data/definitions/117.html[CWE-117]
 |
 |===
+
+[discrete]
+=== OWASP Top 10 for Agentic Applications
+
+The
+https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/[OWASP Top 10 for Agentic Applications 2026]
+describes critical risks for autonomous AI agents. Juice Shop's AI/LLM
+challenges primarily exercise goal hijacking, tool misuse, and privilege
+abuse through the chatbot and related flows:
+
+* *ASI01 Agent Goal Hijack* — Manipulating an agent's objectives or
+multi-step behavior (e.g. Chatbot Prompt Injection, Greedy Chatbot
+Manipulation, System Prompt Extraction).
+* *ASI02 Tool Misuse & Exploitation* — Causing an agent to misuse
+legitimate tools under its authorized privileges (e.g. coupon generation
+via prompt injection / greedy coupon).
+* *ASI03 Identity & Privilege Abuse* — Abusing agent or user identity /
+privilege boundaries (e.g. AI Debugging).
+* *ASI04 Agentic Supply Chain Vulnerabilities* — Compromised third-party
+agents, tools, models, or MCP/A2A artefacts.
+* *ASI05 Unexpected Code Execution (RCE)* — Adversarial code generation
+or execution leading to host or sandbox compromise.
+* *ASI06 Memory & Context Poisoning* — Corrupting stored agent memory,
+RAG context, or conversation history to bias later decisions.
+* *ASI07 Insecure Inter-Agent Communication* — Spoofing or manipulating
+messages exchanged between agents.
+* *ASI08 Cascading Failures* — Faults that propagate and amplify across
+multi-agent workflows.
+* *ASI09 Human-Agent Trust Exploitation* — Misleading humans into
+approving harmful agent actions through over-reliance or persuasion.
+* *ASI10 Rogue Agents* — Agents that drift from intended function and
+act deceptively or harmfully within the ecosystem.
+
+Related Juice Shop AI/LLM challenges today include *Chatbot Prompt
+Injection* (coupon), *Greedy Chatbot Manipulation* (greedy coupon),
+*AI Debugging*, and *System Prompt Extraction* (findings submitted via
+the Customer Complaint form). Several of these also map to the
+https://genai.owasp.org/llm-top-10/[OWASP LLM Top 10], especially
+LLM01 Prompt Injection and LLM06 Excessive Agency.
